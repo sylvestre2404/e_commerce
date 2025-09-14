@@ -1,0 +1,11 @@
+{% for commande in commandes %}
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5>Commande {{ commande.numero_facture }}</h5>
+      <p>Date : {{ commande.date_commande }}</p>
+      <a href="{% url 'generer_facture' commande.id %}" class="btn btn-success">
+        Télécharger la facture
+      </a>
+    </div>
+  </div>
+{% endfor %}
